@@ -3,7 +3,9 @@
 ### My name is Akishyan Premaharan
 
   I'm a student software developer/digital assistant, enthusiastic **to learn more** about programming and digital skills as well as **applying** my current programming/digital skills **to help with** common/real world 
-situations.
+situations. 
+
+I specialize in creating Software Systems and Machine Learning, with an ambition in building full stack applications, systems, and models from my knowledge in programming. 
 
 # My Projects 👨🏾‍💻
 
@@ -75,9 +77,7 @@ In my program, I will soon finish the PXT framework for Game development.
 
 My journey started when I was around seven and a half, tinkering around block code in very basic languages (Scratch, MakeCode), to MakeCode Arcade Typescript, and finally to languages such as Python & JavaScript.
 
-# Focuses and Ambitions 🔎
 
-My focuses and **ambitions** are **to pursue** full stack development, and **to have a variety** of software to use for professional usage, as well as using my programming knowledge to build applications, systems, and websites.
 
 # Currently Learning 📖
 
