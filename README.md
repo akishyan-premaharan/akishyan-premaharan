@@ -2,7 +2,7 @@
 
 ### My name is Akishyan Premaharan
 
-I'm a student software developer/digital assistant, enthusiastic **to learn more** about programming and developing digital skills. 
+I'm a student software developer/digital assistant, enthusiastic to learn more about programming and developing digital skills. 
 
 I specialize in creating software and Machine Learning, with an ambition in building full stack applications, systems, and models from my knowledge in programming.
 
