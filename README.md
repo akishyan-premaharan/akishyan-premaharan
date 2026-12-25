@@ -22,7 +22,7 @@ I specialize in creating software and Machine Learning, with an ambition in buil
 ### Languages 🔤
 
  [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://python.org)
- [![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)](https://rust-lang.org/)
+ [![Rust](https://img.shields.io/badge/rust-D34516.svg?style=for-the-badge&logo=rust&logoColor=white)](https://rust-lang.org/)
  [![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)](https://tc39.es)
  [![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://arcade.makecode.com/#editor)
  [![BASH Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://www.freecodecamp.org/news/bash-scripting-tutorial-linux-shell-script-and-command-line-for-beginners/) 
@@ -49,6 +49,7 @@ I specialize in creating software and Machine Learning, with an ambition in buil
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
 [![Stack Overflow](https://img.shields.io/badge/-Stack%20overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/questions)
 ![Linux Kernel](https://img.shields.io/badge/Linux%20Kernel%20VM-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
+[![Cargo](https://img.shields.io/badge/Cargo-D34516.svg?style=for-the-badge&logo=rust&logoColor=white)](https://doc.rust-lang.org/cargo/)
 
 ### Other Productivity Software
 
