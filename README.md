@@ -2,54 +2,53 @@
 
 ### My name is Akishyan Premaharan
 
-  I'm a student software developer/digital assistant, enthusiastic **to learn more** about programming and digital skills as well as **applying** my current programming/digital skills **to help with** common/real world 
-situations. 
+I'm a student software developer/digital assistant, enthusiastic **to learn more** about programming and developing digital skills. 
 
-I specialize in creating Software Systems and Machine Learning, with an ambition in building full stack applications, systems, and models from my knowledge in programming. 
+I specialize in creating software and Machine Learning, with an ambition in building full stack applications, systems, and models from my knowledge in programming.
 
-# My Projects 👨🏾‍💻
+# Top Projects 👨🏾‍💻
 
 | Project| Description|
 |:--------|:----------|
 |**[JavaScript Text Editor](https://github.com/akishyan-premaharan/js-text-editor)**| A Web text processor written in JavaScript/HTML/CSS3|
 |**[Python Text Editor](https://github.com/akishyan-premaharan/python-text-editor)**| A command line text editor built natively on Python, that features text analysis, generation, and data visualization with Python's data science libraries
-|**[ConchEdit](https://github.com/akishyan-premaharan/ConchEdit)**| A developer environment built on BASH, with version control/syntax highlighting, powered by Unix/GNU software|
-|**[Artifical Neuron](https://github.com/akishyan-premaharan/neuron)**| A number prediction neuron built on the PyTorch library|
+|**[ConchEdit](https://github.com/akishyan-premaharan/ConchEdit)**| A code editor built in Rust, with version history, configuration, and Unix/GNU architecture|
+|**[Artificial Neuron](https://github.com/akishyan-premaharan/neuron)**| A number prediction neuron built on the PyTorch library|
 |**[Risk Reader](https://github.com/akishyan-premaharan/risk-reader-software)**| An AI-automated risk reader built on Python, to search for unfavourable terms and risks in legal and personal agreements (ToS, Ultimatums, etc.)|
 |**[Gesso Model](https://github.com/akishyan-premaharan/gesso-model)**| A basic AI Image Generation model creating with the **PXT Framework!**!|
-|**[Lua Password Generator](https://github.com/akishyan-premaharan/lua-password-generator)**|A password generation algorithm following **real life international cybersecurity** protocols that was made under a personal challenge to try to learn basic Lua!|
 
 # Technology Stack 💻 
 
 ### Languages 🔤
 
  [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://python.org)
+ [![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)](https://rust-lang.org/)
  [![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)](https://tc39.es)
  [![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://arcade.makecode.com/#editor)
+ [![BASH Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://www.freecodecamp.org/news/bash-scripting-tutorial-linux-shell-script-and-command-line-for-beginners/) 
  [![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)](https://en.wikipedia.org/wiki/HTML5)
- [![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)](https://stackedit.io/app#)
-[![BASH Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://www.freecodecamp.org/news/bash-scripting-tutorial-linux-shell-script-and-command-line-for-beginners/) [![CSS3](https://img.shields.io/badge/css3-1036C9.svg?style=for-the-badge&logo=css&logoColor=white)](https://en.wikipedia.org/wiki/CSS)
- 
-### Developer Tools 🛠
+[![CSS3](https://img.shields.io/badge/css3-1036C9.svg?style=for-the-badge&logo=css&logoColor=white)](https://en.wikipedia.org/wiki/CSS)
 
-#### Code Editors/IDEs 
+ 
+### Frameworks & Libraries
+
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)](https://matplotlib.org/)
+[![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![PXT](https://img.shields.io/badge/PXT%20Framework-%23470CA6.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://arcade.makecode.com/#editor)
+![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
+
+### Code Editors/IDEs
 [![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)](https://colab.research.google.com/notebook)
 [![Google Colab](https://img.shields.io/badge/Google%20Colab-%23F9A825.svg?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/notebook)
 [![VSCode](https://img.shields.io/badge/VSCode-0065A9.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
 [![MakeCode Arcade](https://img.shields.io/badge/MakeCode%20Arcade-%23470CA6.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://arcade.makecode.com/#editor)
-[![OneCompiler.com](https://img.shields.io/badge/%3C%7C%3E%20OneCompiler.com-2563EB.svg?style=for-the-badge)](https://onecompiler.com/)
-[![Pythoncomplier.io](https://img.shields.io/badge/pythoncompiler.io-1B2A3A?style=for-the-badge&logo=python&logoColor=ffdd54)](https://pythoncompiler.io/)
+[![GitHub Codespaces](https://img.shields.io/badge/Github%20Codespaces-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
 
-
-#### Other Environments 
-[![PXT](https://img.shields.io/badge/PXT%20Framework-%23470CA6.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://arcade.makecode.com/#editor)
-[![Google Chrome](https://img.shields.io/badge/Google%20Chrome%20-%234285F4.svg?style=for-the-badge&logo=GoogleChrome&logoColor=white)](https://www.google.com/chrome/)
-![Linux Kernel VM](https://img.shields.io/badge/Linux%20Kernel%20VM-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
-
-#### General Developer Utilities 
+### Utilities 
 [![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
 [![Stack Overflow](https://img.shields.io/badge/-Stack%20overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/questions)
+![Linux Kernel](https://img.shields.io/badge/Linux%20Kernel%20VM-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
 
 ### Other Productivity Software
 
@@ -64,11 +63,6 @@ I specialize in creating Software Systems and Machine Learning, with an ambition
 
 [![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)](https://colab.research.google.com/notebook)
 
-### 📊  Data Science Libraries
-
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)](https://matplotlib.org/)
-[![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
-
 ### Education in Programming
 
 Overall, I learned programming from both an actual ISTE-certified STEM Education program, CodeNinjas, and many free resources online.
@@ -77,17 +71,11 @@ In my program, I will soon finish the PXT framework for Game development.
 
 My journey started when I was around seven and a half, tinkering around block code in very basic languages (Scratch, MakeCode), to MakeCode Arcade Typescript, and finally to languages such as Python & JavaScript.
 
-
-
 # Currently Learning 📖
 
-### For Programming 
+I'm currently learning more about software system design and architecture, focusing on application structure, features, and development.
 
-I'm currently learning more about OOP (Object Oriented Programming), data science libraries **in Python (My primary language)**, frontend (HTML/CSS/JavaScript), along with shell scripting for automation. 
-
-### For Digital Skills 
-
-I'm currently exploring more software, such as the very basics of Adobe Express for basic design.
+Alongside this, I'm expanding my knowledge of machine learning and how models are created, trained, and applied.
 
 ## Quotes
 
